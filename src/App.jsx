@@ -287,9 +287,12 @@ function PokemonModal({
           {capitalize(pokemon.name)}{" "}
           <small>#{String(pokemon.id).padStart(3, "0")}</small>
         </h2>
-        <button onClick={toggleFavorite}>
-          {isFavorite ? "Remover ❤️" : "Agregar 🤍"}
-        </button>
+        <div style={{ display: "flex", gap: "10px" }}>
+          <button onClick={toggleFavorite}>
+            {isFavorite ? "Remover ❤️" : "Agregar 🤍"}
+          </button>
+          <button className="closeBtn" onClick={onClose}>✖</button>
+        </div>
       </div>
 
       <img
