@@ -49,19 +49,6 @@ npm run dev
 ```
 
 
-##  Estructura del Proyecto
-
-pokedex-react/
-│── public/              # Archivos estáticos (favicon, logo, etc.)
-│── src/
-│   ├── components/      # Componentes reutilizables
-│   ├── App.jsx          # Componente principal
-│   ├── main.jsx         # Punto de entrada
-│   └── styles.css       # Estilos globales
-│── index.html
-│── package.json
-│── README.md
-
 ##  Autor
 
 Desarrollado por Diego Andres Perez Avial
